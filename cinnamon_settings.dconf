@@ -1,0 +1,112 @@
+[/]
+alttab-switcher-delay=100
+alttab-switcher-enforce-primary-monitor=true
+alttab-switcher-show-all-workspaces=false
+alttab-switcher-style='coverflow'
+alttab-switcher-warp-mouse-pointer=false
+desktop-effects-on-dialogs=false
+enabled-applets=['panel2:left:0:Cinnamenu@json:16', 'panel2:center:0:calendar@cinnamon.org:17', 'panel2:right:5:systray@cinnamon.org:19', 'panel2:right:4:network@cinnamon.org:20', 'panel2:right:3:notifications@cinnamon.org:21', 'panel2:right:6:power@cinnamon.org:22', 'panel2:right:2:sound@cinnamon.org:23', 'panel2:right:1:removable-drives@cinnamon.org:24', 'panel2:center:1:sessionManager@scollins:25', 'panel1:right:0:panel-launchers@cinnamon.org:26']
+enabled-extensions=['opacify@anish.org', 'transparent-panels@germanfr']
+next-applet-id=27
+no-adjacent-panel-barriers=false
+panel-edit-mode=false
+panel-zone-icon-sizes='[{"left": 0, "center": 0, "right": 0, "panelId": 2}]'
+panel-zone-symbolic-icon-sizes='[{"left": 20, "center": 28, "right": 28, "panelId": 2}]'
+panel-zone-text-sizes='[{"left":0,"center":0,"right":0,"panelId":2}]'
+panels-autohide=['1:false', '2:false']
+panels-enabled=['2:0:top']
+panels-height=['1:40', '2:30']
+panels-hide-delay=['1:0', '2:0']
+panels-show-delay=['1:0', '2:0']
+window-effect-speed=1
+
+[desktop/a11y/applications]
+screen-keyboard-enabled=true
+
+[desktop/applications/calculator]
+exec='gnome-calculator'
+
+[desktop/applications/terminal]
+exec='gnome-terminal'
+exec-arg='--'
+
+[desktop/background]
+picture-options='zoom'
+picture-uri='file:///usr/share/backgrounds/linuxmint/ktee_linuxmint.png'
+
+[desktop/background/slideshow]
+delay=15
+image-source='directory:///home/phoenix/Pictures'
+
+[desktop/input-sources]
+sources=[('xkb', 'gb')]
+
+[desktop/interface]
+cursor-blink-time=1200
+cursor-size=24
+cursor-theme='Bibata-Modern-Classic'
+gtk-theme='Mint-Y-Dark-Aqua'
+icon-theme='Yaru-blue'
+text-scaling-factor=1.0
+toolkit-accessibility=true
+
+[desktop/media-handling]
+autorun-never=false
+
+[desktop/peripherals/keyboard]
+delay=uint32 500
+repeat-interval=uint32 30
+
+[desktop/peripherals/mouse]
+double-click=400
+drag-threshold=8
+speed=0.0
+
+[desktop/peripherals/touchpad]
+speed=0.0
+
+[desktop/screensaver]
+layout-group=0
+
+[desktop/sound]
+event-sounds=false
+
+[desktop/wm/preferences]
+min-window-opacity=30
+
+[gestures]
+enabled=true
+pinch-percent-threshold=uint32 40
+swipe-down-2='PUSH_TILE_DOWN::end'
+swipe-down-3='TOGGLE_OVERVIEW::end'
+swipe-down-4='VOLUME_DOWN::end'
+swipe-left-2='PUSH_TILE_LEFT::end'
+swipe-left-3='WORKSPACE_NEXT::end'
+swipe-left-4='WINDOW_WORKSPACE_PREVIOUS::end'
+swipe-percent-threshold=uint32 60
+swipe-right-2='PUSH_TILE_RIGHT::end'
+swipe-right-3='WORKSPACE_PREVIOUS::end'
+swipe-right-4='WINDOW_WORKSPACE_NEXT::end'
+swipe-up-2='PUSH_TILE_UP::end'
+swipe-up-3='TOGGLE_EXPO::end'
+swipe-up-4='VOLUME_UP::end'
+tap-3='MEDIA_PLAY_PAUSE::end'
+
+[muffin]
+draggable-border-width=10
+experimental-features=@as []
+
+[settings-daemon/plugins/color]
+night-light-last-coordinates=(25.666667, -100.316667)
+
+[settings-daemon/plugins/power]
+lid-close-ac-action='suspend'
+lid-close-battery-action='suspend'
+lid-close-suspend-with-external-monitor=true
+sleep-display-ac=300
+sleep-display-battery=300
+sleep-inactive-ac-timeout=600
+sleep-inactive-battery-timeout=600
+
+[theme]
+name='Mint-Y-Dark-Aqua'
